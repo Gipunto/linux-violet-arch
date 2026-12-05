@@ -8,4 +8,4 @@ Linux-violet kernel featuring:
  - CONFIG_PREEMPT set to y
  - CONFIG_NTSYNC set to y
 
-Updated to 7.3.4
+Updated to 7.3.6

@@ -12,7 +12,7 @@
 
 
 pkgbase=linux-violet
-pkgver=7.3.4.violet1
+pkgver=7.3.6.violet1
 pkgrel=1
 pkgdesc='Linux-violet'
 url='https://github.com/Gipunto/linux-violet-arch'
@@ -66,18 +66,18 @@ validpgpkeys=(
   647F28654894E3BD457199BE38DBBDC86092693E  # Greg Kroah-Hartman
   83BC8889351B5DEBBB68416EB8AC08600F108CDF  # Jan Alexander Steffens (heftig)
 )
-sha256sums=('b11b6df8295e8e991ff040b71aaa4994a8b55caa23b6b092907f195b5840fd1f'
+sha256sums=('8183d475a76a0faffa92d6cd500af421f589dfd0300a0f1060bb875e11d45723'
             'SKIP'
-            '0bd7c69abfa671c377989c4795bcb3662a25904d4ec8dbda73204b5689405c2f'
+            'e76df8ca615ad71eb9cc214b8293202287a4efb1136098972a832d2ce72a02bf'
             'SKIP'
             '0de0f56c2e3db14b4bb2797aa0362a623d4b7e39643add1da65f91a1cedcdcfd')
-sha256sums_x86_64=('53ecb688c086a8e98f66af43f25b3af20e27f3cf3a30f577bb8708414b93ebe1')
-b2sums=('9b75f615d0a03d6627d7e3db4397882d602161db13cd5efd6226e0e5c5f970d1baea676d9d01edd0f09ed0b7207b6421e6340f1b8e9bd4e8152491ddddcc9021'
+sha256sums_x86_64=('5584db46334661fa7911ce05d9aab137c58e3cca5aa8cfe713413bf11ce74629')
+b2sums=('78da05b71d4fb975d759e7e9f74917531fc06b0740cdf9eab69b1d7b838d6a0cc19a087a629bb41eb4ae77f9ca745cd309e4d90911e4b74347016a059b3fac02'
         'SKIP'
-        'b68e45a3a00532ae7719d5febc5cf487712f7290b2bba60e5bc5fdd693b7477693823f79ea8e9a27dbc66da7bf6c0cbd6cbcfb52a1b420a8d800ec64982a9d09'
+        '5ca895061b555f0561546525f1ab213fe27c1ba7e6a0bbe0f4c6bc7b135db707bd8162d47d107bf2ec862a09b34f970a3b151c6267540d3b20366e102e3421e7'
         'SKIP'
         'cdff5790d6698313cf3e007257a13fd575b3e5c0d6a9661a69ccb66908b5aada4c1e18afecdea38fdf4ff0d0a0b00d9c42fac44443be43170f41ea332bbcbe8e')
-b2sums_x86_64=('95bcbf2c6d51b6c390f4fd60410a16282dc48e3dead2944d0a1a665b5630ef6278483e38b2720ea8a0ea1abbe7206d71b50bf688b5f2bc5e906e302573870048')
+b2sums_x86_64=('bde9281f117b846bd7c441bc745c55dfe41b627df0eee4b005add2a00414597a8cbc98edcdb8b7c8535987f187725f590a1fdce0d5a9de9f2b51fb076288ee39')
 
 # https://www.kernel.org/pub/linux/kernel/v7.x/sha256sums.asc
 
@@ -89,8 +89,9 @@ prepare() {
   cd $_srcname
 
   echo "Setting version..."
-  echo "-$pkgrel" > localversion.10-pkgrel
-  echo "${pkgbase#linux}" > localversion.20-pkgname
+  sed -i 's/^EXTRAVERSION =.*/EXTRAVERSION =/' Makefile
+  echo "-${pkgver##*.}" > localversion.10-violetver
+  echo "-$pkgrel" > localversion.20-pkgrel
 
   local src
   for src in "${source[@]}"; do
