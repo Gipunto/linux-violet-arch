@@ -71,7 +71,7 @@ If you're using GRUB, run `sudo grub-mkconfig -o /boot/grub/grub.cfg` to add `li
 Then reboot your system and select "`Advanced options for ...`" in the GRUB menu and boot `linux-violet`. See [Arch Wiki about GRUB](https://wiki.archlinux.org/title/GRUB) and [GRUB documentation](https://www.gnu.org/software/grub/grub-documentation.html) for more information.
 
 ### systemd-boot
-If you're using systemd-boot, you have to manually edit or create an entry: edit or create `<entry_name>.conf` in /boot/loader/entries/ and set the "`linux`" key to "`/vmlinuz-linux-violet`" and the "`initrd`" key to "`/initramfs-linux-violet.img`".
+If you're using systemd-boot, you have to manually edit or create an entry: edit or create `<entry_name>.conf` in `/boot/loader/entries/` and set the "`linux`" key to "`/vmlinuz-linux-violet`" and the "`initrd`" key to "`/initramfs-linux-violet.img`".
 If you're creating a new entry you will have to set all the other required keys (eg. adding the title, the ucode and the root partition) depending on your machine. See [Arch Wiki about systemd-boot](https://wiki.archlinux.org/title/Systemd-boot) and [systemd-boot documentation](https://systemd.io/BOOT/) for more information.
 
 ### Other bootloaders
