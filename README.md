@@ -8,7 +8,7 @@ Linux-violet kernel featuring:
  - CONFIG_PREEMPT set to y
  - CONFIG_NTSYNC set to y
 
-Updated to 7.3.6
+Updated to 7.3.7
 
 # Documentation
 
@@ -16,7 +16,12 @@ Updated to 7.3.6
     - [Prerequisites](#prerequisites)
     - [Cloning the repository](#cloning-the-repository)
     - [Starting build and installation](#starting-build-and-installation)
-- [Nvidia drivers](#nvidia-drivers)
+- [Booting into `linux-violet`](#booting-into-linux-violet)
+    - [GRUB](#grub)
+    - [systemd-boot](#systemd-boot)
+    - [Other bootloaders](#other-bootloaders)
+    - [Kernel check after reboot](#kernel-check-after-reboot)
+- [NVIDIA drivers](#nvidia-drivers)
 
 ## Building and Installation
 
@@ -59,11 +64,29 @@ sudo pacman -U linux-violet-*.pkg.tar.zst
 ```
 
 
-## Nvidia drivers
+## Booting into `linux-violet`
+
+### GRUB
+If you're using GRUB, run `sudo grub-mkconfig -o /boot/grub/grub.cfg` to add `linux-violet` to the GRUB menu.
+Then reboot your system and select "`Advanced options for ...`" in the GRUB menu and boot `linux-violet`. See [Arch Wiki about GRUB](https://wiki.archlinux.org/title/GRUB) and [GRUB documentation](https://www.gnu.org/software/grub/grub-documentation.html) for more information.
+
+### systemd-boot
+If you're using systemd-boot, you have to manually edit or create an entry: edit or create `<entry_name>.conf` in /boot/loader/entries/ and set the "`linux`" key to "`/vmlinuz-linux-violet`" and the "`initrd`" key to "`/initramfs-linux-violet.img`".
+If you're creating a new entry you will have to set all the other required keys (eg. adding the title, the ucode and the root partition) depending on your machine. See [Arch Wiki about systemd-boot](https://wiki.archlinux.org/title/Systemd-boot) and [systemd-boot documentation](https://systemd.io/BOOT/) for more information.
+
+### Other bootloaders
+If you're using a different bootloader than GRUB or systemd-boot, see your bootloader documentation.  [Arch Wiki about Boot loader](https://wiki.archlinux.org/title/Arch_boot_process#Boot_loader)
+
+### Kernel check after reboot
+Once you have booted into your system, run `uname -r` to verify if you booted into the right kernel.
+If you see "`violet`" in the output, the kernel was loaded successfully.
+
+
+## NVIDIA drivers
 
 If you want to use nvidia drivers, remember to use the `nvidia-open-dkms` package instead of `nvidia-open`:
 ```bash
 sudo pacman -S nvidia-open-dkms
 ```
 
-`nvidia-open` and `nvidia-open-lts` won't work because they include prebuilt modules for the mainline kernel. See [Arch Wiki](https://wiki.archlinux.org/title/NVIDIA) for more information about Nvidia drivers.
+`nvidia-open` and `nvidia-open-lts` won't work because they include prebuilt modules for the mainline kernel. See [Arch Wiki about NVIDIA](https://wiki.archlinux.org/title/NVIDIA) for more information.
