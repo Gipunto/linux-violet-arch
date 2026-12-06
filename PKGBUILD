@@ -12,7 +12,7 @@
 
 
 pkgbase=linux-violet
-pkgver=7.3.7.violet1
+pkgver=7.3.8.violet1
 pkgrel=1
 pkgdesc='Linux-violet'
 url='https://github.com/Gipunto/linux-violet-arch'
@@ -66,18 +66,18 @@ validpgpkeys=(
   647F28654894E3BD457199BE38DBBDC86092693E  # Greg Kroah-Hartman
   83BC8889351B5DEBBB68416EB8AC08600F108CDF  # Jan Alexander Steffens (heftig)
 )
-sha256sums=('c4cbb90c12f90d59e49320b9ab0b5e7b7de0c15dd56ede5bc0c81ba16b30e59d'
+sha256sums=('92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec'
             'SKIP'
-            '23037457924ee72147064f56db027d8d59ad5a5717bf8579fe4b264d81531a51'
+            'a0ec177eb3a93f03227724b7a509f2aa91f78ed25cbfa24f0758b0b8fc927133'
             'SKIP'
             '0de0f56c2e3db14b4bb2797aa0362a623d4b7e39643add1da65f91a1cedcdcfd')
-sha256sums_x86_64=('2fecf202e52d6a5790ed58d40d147126f861285e4cdb02f970fa3c77eb6acab7')
-b2sums=('3a1e78505f93384354c0e0561b88e46dbbb92e35d0a0187a65c385324a5c3491363dbba9fd7bf4f95a12e8b878fbdd74fbc216f1b461a1f4c1df516edd597efd'
+sha256sums_x86_64=('7842eca430c88c295b4f9a90f094e3cfbeb94cffb61cfe1e942cffe02835d60c')
+b2sums=('5873e9fbacb6f5e5e8fbea280bd0372bc3b4dfd532716ec64910fda23191e7890e9b63e7da2eb9349211e3bf8f7e33a55f5385c6febd389a78b49498e00971ad'
         'SKIP'
-        '5fd182a189e7b6874b5c94c6f2f1ad4a60fa09ccf83e8de4066ffcb6b32526943b4814018eb5c66f5a6b383c34615cea2edac25ea678e1dad13131f629c77fe8'
+        '3e04101dd7f3cd9f5d50f70a7d719e06be1e01e8d581c588198d43295297f4eb20ac34971860bb85515aa6169f24ecc27314debff79e3e8b15bc1c07f4de9798'
         'SKIP'
         'cdff5790d6698313cf3e007257a13fd575b3e5c0d6a9661a69ccb66908b5aada4c1e18afecdea38fdf4ff0d0a0b00d9c42fac44443be43170f41ea332bbcbe8e')
-b2sums_x86_64=('cee44965fa33eb1555dfed21859f1f52d9bbc480ed1c26a7013f8383d10f760e35a9a8c49f1ac3462bf8732d8329503128fb928a914c69a9f022d69dee36fe43')
+b2sums_x86_64=('9a9a2734bae97c2529943affa121cb73ee528db2771d2579cd26a115dea1128dd0cc85abd031c9e2354097ba33c3aff6486ed5180c1c3997d61fb25096bd9383')
 
 # https://www.kernel.org/pub/linux/kernel/v7.x/sha256sums.asc
 
