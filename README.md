@@ -4,6 +4,7 @@ Linux-violet kernel featuring:
  - Arch Linux mainline patches
  - BORE scheduler
  - 1000HZ Tickrate
+ - CONFIG_X86_NATIVE_CPU set to y (from 7.3.8.violet1-3)
  - CONFIG_NO_HZ_FULL set to y
  - CONFIG_PREEMPT set to y
  - CONFIG_NTSYNC set to y
