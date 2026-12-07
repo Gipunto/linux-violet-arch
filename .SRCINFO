@@ -1,7 +1,7 @@
 pkgbase = linux-violet
 	pkgdesc = Linux-violet
 	pkgver = 7.3.8.violet1
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/Gipunto/linux-violet-arch
 	arch = x86_64
 	license = GPL-2.0-only

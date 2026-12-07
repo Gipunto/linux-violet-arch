@@ -13,7 +13,7 @@
 
 pkgbase=linux-violet
 pkgver=7.3.8.violet1
-pkgrel=1
+pkgrel=2
 pkgdesc='Linux-violet'
 url='https://github.com/Gipunto/linux-violet-arch'
 _schedfile='0001-linux7.3-rc2-bore-7.0.0.patch'
@@ -107,9 +107,9 @@ prepare() {
   make olddefconfig
   diff -u ../config.$CARCH .config || :
 
+  sed -i 's/^EXTRAVERSION =.*/EXTRAVERSION =/' Makefile
   make -s kernelrelease > version
   echo "Prepared $pkgbase version $(<version)"
-  sed -i 's/^EXTRAVERSION =.*/EXTRAVERSION =/' Makefile
 }
 
 build() {
