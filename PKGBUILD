@@ -6,6 +6,7 @@
 # - Arch Linux mainline patches
 # - BORE scheduler
 # - 1000HZ Tickrate
+# - CONFIG_X86_NATIVE_CPU set to y (from 7.3.8.violet1-3)
 # - CONFIG_NO_HZ_FULL set to y
 # - CONFIG_PREEMPT set to y
 # - CONFIG_NTSYNC set to y
@@ -13,7 +14,7 @@
 
 pkgbase=linux-violet
 pkgver=7.3.8.violet1
-pkgrel=2
+pkgrel=3
 pkgdesc='Linux-violet'
 url='https://github.com/Gipunto/linux-violet-arch'
 _schedfile='0001-linux7.3-rc2-bore-7.0.0.patch'
@@ -71,13 +72,13 @@ sha256sums=('92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec'
             'a0ec177eb3a93f03227724b7a509f2aa91f78ed25cbfa24f0758b0b8fc927133'
             'SKIP'
             '0de0f56c2e3db14b4bb2797aa0362a623d4b7e39643add1da65f91a1cedcdcfd')
-sha256sums_x86_64=('7842eca430c88c295b4f9a90f094e3cfbeb94cffb61cfe1e942cffe02835d60c')
+sha256sums_x86_64=('e1b6bc25d63257f0b57f1eb390183e46760bf9ea00823406be42f51218a18e9c')
 b2sums=('5873e9fbacb6f5e5e8fbea280bd0372bc3b4dfd532716ec64910fda23191e7890e9b63e7da2eb9349211e3bf8f7e33a55f5385c6febd389a78b49498e00971ad'
         'SKIP'
         '3e04101dd7f3cd9f5d50f70a7d719e06be1e01e8d581c588198d43295297f4eb20ac34971860bb85515aa6169f24ecc27314debff79e3e8b15bc1c07f4de9798'
         'SKIP'
         'cdff5790d6698313cf3e007257a13fd575b3e5c0d6a9661a69ccb66908b5aada4c1e18afecdea38fdf4ff0d0a0b00d9c42fac44443be43170f41ea332bbcbe8e')
-b2sums_x86_64=('9a9a2734bae97c2529943affa121cb73ee528db2771d2579cd26a115dea1128dd0cc85abd031c9e2354097ba33c3aff6486ed5180c1c3997d61fb25096bd9383')
+b2sums_x86_64=('50648837f41ec39229d20229e352adcd4164921563b03e1f47eda24821d28472dc8a502cecfddea0c88737a79841146e3a4d171cb9115559620a4b492cfbe13b')
 
 # https://www.kernel.org/pub/linux/kernel/v7.x/sha256sums.asc
 

@@ -1,7 +1,7 @@
 pkgbase = linux-violet
 	pkgdesc = Linux-violet
 	pkgver = 7.3.8.violet1
-	pkgrel = 2
+	pkgrel = 3
 	url = https://github.com/Gipunto/linux-violet-arch
 	arch = x86_64
 	license = GPL-2.0-only
@@ -50,8 +50,8 @@ pkgbase = linux-violet
 	b2sums = SKIP
 	b2sums = cdff5790d6698313cf3e007257a13fd575b3e5c0d6a9661a69ccb66908b5aada4c1e18afecdea38fdf4ff0d0a0b00d9c42fac44443be43170f41ea332bbcbe8e
 	source_x86_64 = config.x86_64
-	sha256sums_x86_64 = 7842eca430c88c295b4f9a90f094e3cfbeb94cffb61cfe1e942cffe02835d60c
-	b2sums_x86_64 = 9a9a2734bae97c2529943affa121cb73ee528db2771d2579cd26a115dea1128dd0cc85abd031c9e2354097ba33c3aff6486ed5180c1c3997d61fb25096bd9383
+	sha256sums_x86_64 = e1b6bc25d63257f0b57f1eb390183e46760bf9ea00823406be42f51218a18e9c
+	b2sums_x86_64 = 50648837f41ec39229d20229e352adcd4164921563b03e1f47eda24821d28472dc8a502cecfddea0c88737a79841146e3a4d171cb9115559620a4b492cfbe13b
 
 pkgname = linux-violet
 	pkgdesc = The Linux-violet kernel and modules
